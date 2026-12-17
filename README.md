@@ -15,7 +15,7 @@
 
 Вариант 1: расширение **Live Server** в VS Code, затем «Open with Live Server» на `index.html`.
 
-Вариант 2: в папке проекта выполните команду и откройте http://localhost:8000
+
 
 ```bash
 python -m http.server 8000
