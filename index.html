@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Космические новости</title>
+  <!-- Иконка вкладки: эмодзи ракеты внутри SVG -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Космические новости</h1>
+    <p>Свежие публикации о запусках, миссиях и открытиях</p>
+  </header>
+
+  <main>
+    <nav class="tabs" aria-label="Разделы">
+      <button type="button" id="tab-feed" class="btn" aria-pressed="true">Лента</button>
+      <button type="button" id="tab-saved" class="btn" aria-pressed="false">Читать позже</button>
+    </nav>
+
+    <!-- Отправка формы работает и по кнопке, и по Enter -->
+    <form id="search-form" class="controls" role="search">
+      <input type="search" id="search-input" aria-label="Поиск по новостям" placeholder="Поиск на английском, например Mars">
+      <button type="submit" class="btn btn-main">Найти</button>
+      <select id="source-select" aria-label="Источник">
+        <option value="">Все источники</option>
+      </select>
+    </form>
+
+    <p id="counter" class="counter" aria-live="polite"></p>
+    <div id="grid" class="grid"></div>
+
+    <div id="message" class="message" role="status" hidden></div>
+    <div id="error" class="message error" role="alert" hidden>
+      <p id="error-text"></p>
+      <button type="button" id="retry" class="btn">Повторить</button>
+    </div>
+
+    <button type="button" id="load-more" class="btn btn-main load-more" hidden>Загрузить ещё</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
