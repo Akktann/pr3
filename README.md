@@ -31,6 +31,10 @@ python -m http.server 8000
 | `style.css` | Стили; цвета, шрифты и отступы заданы переменными в начале файла |
 | `script.js` | Запросы к API, карточки, поиск и сохранение |
 
+## Presetation
+
+- https://docs.google.com/presentation/d/1D9hgekahFRsQM8jBmwFVTZ7wyiEFtoi0/edit?usp=sharing&ouid=110548612029130290393&rtpof=true&sd=true
+
 ## API
 
 [Spaceflight News API v4](https://api.spaceflightnewsapi.net/v4/docs/), бесплатный, без ключа.
